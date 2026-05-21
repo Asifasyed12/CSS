@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body{
+            font-family: sans-serif;
+            background-color: #F7F9FC;
+            margin: 0px;
+        }
+        .navbar{
+            display: flex;
+            /* align-items: center; */
+            justify-content: space-between;
+
+            border: 2px solid black;
+            background-color: white;
+            padding: 8px 40px;
+            box-shadow:6px 4px 7px gray ;
+
+        }
+        .menu{
+            display: flex;
+            gap: 25px;
+        }
+        .download{
+            display: flex;
+            gap: 20px;
+            align-items: center;
+
+        }
+
+        .download a{
+            text-decoration: none;
+            color: black;
+
+        }
+        button{
+            padding: 8px 15px 8px 1px;
+            border-radius: 999px;
+            background-color: #002970;
+            color: white;
+            border: none;
+
+            
+        }
+           
+            
+        
+        /* .fa-circle-user{
+            font-size: 1.8rem;
+            
+        } */
+        .download button .fa-user{
+            background-color: #00BAF2;
+            border-radius: 50%;
+            padding: 7px;
+             margin-right: 10px;
+
+        }
+        .menu li{
+            position: relative;
+        }
+        .dropdown{
+            position: absolute;
+            /* top:60px; */
+            top: 100%;
+            background-color: white;
+            padding: 25px;
+            width: 160px;
+            border-radius: 15px;
+            display: none;
+        }
+        .dropdown li{
+            padding: 10px 0px;
+        }
+        .dropdown li a{
+            text-decoration: none;
+        }
+        .menu li:hover .dropdown{
+            display: block;
+        }
+
+
+        .login-container{
+            display: flex;
+            width: 100%;
+            height: 50%;
+            gap: 20px;
+            margin: 20px;
+           
+         }   
+         .login-container .box{   
+
+        
+            width:80%;
+            height: flexible;
+            /* border: 2px solid black; */
+            border-radius: 20px;
+            
+        }
+        .login-container .box{
+            display: flex;
+            justify-content: space-evenly;
+            gap: 5px;
+            padding: 10px 5px 10px 5px;
+            background-color: #FFFFFF;
+          
+        }
+        .box .image{
+             width: 15%;
+            height: 15%;
+            /* border: 1px solid red; */
+            border-radius: 20px;
+            padding: 4px; 
+        }
+         .login-container .upi{
+            width: 15%;
+            /* height: 70%; */
+            /* border: 2px solid black; */
+            border-radius: 20px;
+        }
+        .login-container .upi img{
+            width: 100%;
+            height: 100%;
+        }
+
+
+        .main {
+        display: flex;
+        flex-direction: row;
+        gap: 1%;
+        margin: 20px;
+      }
+      .parent img {
+        width: 650px;
+        border-radius: 20px;
+        border: none;
+        outline: none;
+      }
+      .child img {
+        width: 650px;
+        border-radius: 20px;
+        border: none;
+        outline: none;
+      }
+      .main2{
+        display: flex;
+        gap: 20px; 
+        margin: 20px;
+      }
+      .main2 .one img{
+        width: 430px;
+      }
+      .main2 .two img{
+        width: 430px;
+      }
+      .main2 .three img{
+        width: 430px;
+      }
+
+
+      .parent-container{
+            display: flex;
+            background-color: white;
+            padding: 5% 0 5% 8%;
+            margin: 5%;
+            border-radius: 15px;
+            gap: 40px;
+            
+        }
+        .paytm_upi_container{
+            /* border: 2px solid black; */
+            width: 60%;
+            margin-top: 40px;
+        }
+        .paytm_upi_container h1{
+            font-size: 2.5rem;
+        }
+        .paytm_upi_container p{
+            font-size:1.3rem;
+        }
+        .anchor_images img{
+            width: 30%;
+        }
+        .paytm_upi_container .upi_image{
+            width:40%;
+        }
+        .paid_image_container{
+            margin-top:  -45px;
+        }
+        .paid_image_container img{
+            width: 90%;
+        }
+
+
+        .paytm-credit-container{
+            display: flex;
+            gap: 15px;
+            margin: 5%;
+        }
+        .credit-card{
+            /* border: 2px solid black; */
+            padding: 5% 4% 3% 2%;
+        }
+        .credit-card .image1{
+                width:30%;
+
+        }
+        .credit-card button{
+            padding: 10px 25px;
+            border-radius: 999px;
+            border: 2px solid #002970;
+            color: #002970;
+        }
+        .credit-card button:hover{
+            background-color:#002970 ;
+            color: white;
+        }
+        .credit-card .image2{
+            width: 40%;
+        }
+        .credit-card .apply{
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        .credit-card .image3{
+            width: 85%;
+        }
+        .credit-bg {
+            
+            background-image: url(https://assetscdn1.paytm.com/images/catalog/view_item/1725638720587.png);
+            background-size: cover;
+        }
+        .family-bg{
+            background-image: url(https://assetscdn1.paytm.com/images/catalog/view_item/1725638720587.png);
+        }
+
+        
+    
+        
+
+@media(max-width:576px){
+    .paytm-credit-container{
+        flex-direction: column;
+    }
+.credit-cards h1{
+    font-size:2 rem;
+}
+.credit-cards .apply{
+    flex-direction: column;
+    align-items: center;
+}
+.credit-cards .image2{
+    width: 70%;
+}
+}
+
+
+.parent-container{
+            display: flex;
+            background-color: white;
+            padding: 5% 0 5% 8%;
+            margin: 5%;
+            border-radius: 15px;
+            gap: 40px;
+        }
+        .paytm-money{
+            width:40%;
+            margin-top: 40px;
+
+        }
+        .paytm-money h1{
+            font-size: 2.5rem;
+        }
+         .paytm-money h2{
+            font-size: 2.5rem;
+        } 
+        .paytm-money p{
+            font-size: 1.3rem;
+        }
+
+        .anchor-image{
+            width: 30%;
+            padding: 5px;
+            background-color: blue;
+        }
+        .paragraph p{
+            font-size: smaller;
+        }
+        .phone{
+            margin-top: -45px;
+        }
+        .phone img{
+            width: 90%;
+        }
+
+        .parent-container{
+            display: flex;
+            background-color: white;
+            padding: 5% 0 5% 8%;
+            margin: 5%;
+            border-radius: 15px;
+            gap: 40px;
+        }
+        .paytm-money{
+            width:40%;
+            margin-top: 10px;
+
+        }
+        .upi-amount{
+            font-size: small;
+        }
+        .paytm-money h1{
+            font-size: 2.5rem;
+        }
+        /* .paytm-money h2{
+            font-size: 2.5rem;
+        } */
+        .paytm-money p{
+            font-size: 1.5rem;
+        }
+
+           .paytm-money button{
+            padding: 10px 25px;
+            border-radius: 999px;
+            border: 2px solid #002970;
+            color: #002970;
+        }
+        .paytm-money button:hover{
+            background-color:#002970 ;
+            color: white;
+        }    
+        
+        .parent-container  .ai{
+             margin-top: -100px; 
+        }
+        .ai{
+            width: 60%;
+        }
+
+
+
+
+
+    </style>
+  </head>
+  <body>
+    <header class="navbar">
+      <div>
+        <img src="https://pwebassets.paytm.com/commonwebassets/paytmweb/header/images/logo_new.svg"alt=""/>
+      </div>
+      <ul type="none" class="menu">
+        <li>Recharge & Bills
+                <ul type="none" class="dropdown">
+                    <li><a href="">Mobile Recharge</a></li>
+                    <li><a href="">Electricity Bill</a></li>
+                    <li><a href="">DTH Recharge</a></li>
+                    <li><a href="">Muncipal bill</a></li>
+                    <li><a href="">water bill</a></li>
+                    <li><a href="">Gas & cylinder</a></li>
+                    <li><a href="">Loan EMI</a></li>
+                    <li><a href="">Insurance Premium</a></li>
+                    <li><a href="">Challans</a></li>
+                </ul>
+        </li>
+        
+        <li>Ticket Booking</li>
+        <li>Payments & Services</li>
+        <li>Paytm for Business</li>
+        <li>Company</li>
+      </ul>
+      <div class="download">
+        <a href=""><i class="fa-solid fa-download"></i>Download App</a>
+        <button><i class="fa-solid fa-user"></i> Sign In</button>
+      </div>
+      
+    </header>
+
+
+    <h1>Recharges & Bill Payments</h1>
+        
+    <div class="login-container">
+        <div class="box">
+
+            <div class="image">
+            <a target="_blank" href="https://paytm.com/recharge"><img src="https://assetscdn1.paytm.com/images/catalog/view_item/3179318/36886801089433092.png" alt=""></a>
+            <p>Mobile Recharge</p>
+            </div>
+
+            <div class="image">
+            <a target="_blank" href="https://paytm.com/dth-recharge"><img src="https://assetscdn1.paytm.com/images/catalog/view_item/3179317/36886820392724710.png" alt=""></a>
+            <p>DTH Recharge</p>
+            </div>
+
+            <div class="image">
+                <a target="_blank"  href="https://paytm.com/fastag-recharge"><img src="https://assetscdn1.paytm.com/images/catalog/view_item/3179320/36886837922197985.png" alt=""></a>
+                <p>FasTag Recharge</p>
+            </div>
+
+            <div class="image">
+                <a target="_blank" href="https://paytm.com/electricity-bill-payment"><img src="https://assetscdn1.paytm.com/images/catalog/view_item/3179321/4291158023212300.png" alt=""></a>
+                <p>Electricity Bill</p>
+            </div>
+
+            <div class="image">
+                <a target="_blank" href="https://paytm.com/loan-emi-payment"><img src="https://assetscdn1.paytm.com/images/catalog/view_item/3179322/4291177446001440.png" alt=""></a>
+                <p>Loan EMI payment</p>
+            </div>
+
+            <div class="image">
+                <a  target="_blank" href="https://paytm.com/"><img src="https://assetscdn1.paytm.com/images/catalog/view_item/3179319/36886901834673050.png" alt=""></a>
+                <p>view all products</p>
+            </div>
+
+        </div>          
+   
+    
+         <div class="upi">
+         <img src="https://assetscdn1.paytm.com/images/catalog/view_item/3179325/4291045606114157.png">
+         </div>
+
+    </div>
+
+
+    <div class="main">
+      <div class="parent">
+        <img
+          src="https://assetscdn1.paytm.com/images/catalog/view_item/3179326/36888278327861604.png"
+          alt=""
+        />
+      </div>
+      <div class="child">
+        <img
+          src="https://assetscdn1.paytm.com/images/catalog/view_item/3179327/36887667031536363.png"
+          alt=""
+        />
+      </div>
+    </div>
+    <div class="main2">
+      <div class="one">
+        <img
+          src="https://assetscdn1.paytm.com/images/catalog/view_item/2988609/4291841603322316.png"
+          alt=""
+        />
+      </div>
+      <div class="two">
+        <img
+          src="https://assetscdn1.paytm.com/images/catalog/view_item/3022660/4291820506003774.png"
+          alt=""
+        />
+      </div>
+      <div class="three">
+        <img
+          src="https://assetscdn1.paytm.com/images/catalog/view_item/3134667/36887499051496070.png"
+          alt=""
+        />
+      </div>
+    </div>
+
+    <div class="parent-container">
+    <div class="paytm_upi_container">
+        <img class="upi_image" src="https://assetscdn1.paytm.com/images/catalog/view/342367/1725447383123.png">
+        <h1>Pay anyone directly<br> from your <span style="color:aqua;"> bank <br> account</span></h1>
+        <p>Pay anyone, everywhere. Make contactless & secure payments in-stores or online using Paytm UPI or Directly from your Bank Account. Plus, send & receive money from anyone.</p>
+
+        <a target="_blank" href="https://apps.apple.com/in/app/paytm-secure-upi-payments/id473941634" class="anchor_images">
+            <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2834703/1725432129171.png">
+        </a>
+
+        <a target="_blank" href="https://play.google.com/store/apps/details?id=net.one97.paytm" class="anchor_images">
+            <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2834704/1725432148873.png">
+        </a>
+    </div>
+
+    <div class="paid_image_container">
+    <img src="https://assetscdn1.paytm.com/images/catalog/view/1752741641420.png">
+
+    </div>
+</div>
+
+<div class="paytm-credit-container">
+    <div class="credit-card credit-bg">
+        <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2988623/27220898816562102.png" alt="" class="image1">
+        <h1>One destination for<br>
+          <span style="color:#00BAF2;">Credit Cards</span></h1>
+         <p>Paytm HDFC, SBI Card & Axis Bank Credit Card with<br> assured Cashback and incredible offers.</p>
+
+        <div class="apply">
+         <a href="https://paytm.com/loans-credit-cards/credit-cards/"><button>Apply Now  <i class="fa-solid fa-right-long"></i></button></a>
+            <img src="https://assetscdn1.paytm.com/images/catalog/view_item/1741675100265.png" alt="" class="image2">
+        </div>
+           
+            <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2988623/27221716933469500.png" alt="" class="image3">
+    </div>
+
+
+    <div class="credit-card family-bg">
+        <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2834804/1725623952233.png" alt="" class="image2">
+        <h1>Insurance ka<br>
+          <span style="color:#00BAF2;">Super Market</span></h1>
+         <p>A Smart, Simple & Transparent Platform to Explore & Purchase Insurance.</p>
+        <div class="apply">
+         <a href="https://paytm.com/loans-credit-cards/credit-cards/"><button>Get It Now  <i class="fa-solid fa-right-long"></i></button></a>
+            
+        </div>
+           
+            <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2988624/27217428616091880.png" alt="" class="image3">
+    </div>
+    </div>
+
+
+    <div class="parent-container">
+        <div class="paytm-money">
+        <img class="upi-amount"src="https://assetscdn1.paytm.com/images/catalog/view/308774/1617696247991.png">
+        <h1>Switch to Paytm Money.<br>Pay Less, Trade More.<br></h1>
+        <h2><span style="color: aqua;">Trading Facility<br> (MTF) at 7.99%* p.a.</span></h1>
+        <p>Get up to 4X Buying Power on 1200+ Stocks at Low Interest Rates with Margin Trading Facility by Paytm Money.</p>
+         
+        <a class="anchor-image"></a>
+        <a target="_blank" href="https://www.paytmmoney.com/mtf?utm_source=Paytm&utm_medium=website_banner&utm_campaign=mtf_banner"><button>Invest with MTF</button>  
+        <img src="https://www.paytmmoney.com/mtf?utm_source=Paytm&utm_medium=website_banner&utm_campaign=">
+        </a>
+        
+        <div class="paragraph">
+        <p>Investment in securities market are subject to market risks, read all the related documents carefully before investing. 
+         The securities are quoted as an example and not as a recommendation. Margin Funding as subject to the
+         provisions of SEBI Circular CIR/MRD/DP/54/2017 dated June 13, 2017, and the terms and conditions 
+         mentioned in rights and obligations statement issued by the Paytm Money Limited. For detailed disclaimer please visit: https://www.paytmmoney.com</p>
+        </div>
+    </div>
+
+    <div class="phone">
+        <img src="https://assetscdn1.paytm.com/images/catalog/view/1763534762757.jpg">
+    </div>
+    </div>
+
+    <div class="parent-container">
+        <div class="paytm-money">
+        <img class="upi-amount"src="https://assetscdn1.paytm.com/images/catalog/view/342368/1725447964962.png">
+        <h1>Accept payments<br><span>online & offline</span><br></h1>
+        <p>Millions of small & big businesses use Paytm to accept payments anywhere any time with a wide range of solutions for all kind of merchants</p>
+        <div class="apply">
+         <a href="https://business.paytm.com/"><button>Learn more  <i class="fa-solid fa-right-long"></i></button></a>
+        </div>
+                
+    </div>
+
+    <div class="ai">
+        <img src="https://assetscdn1.paytm.com/images/catalog/view/1752735625336.png">
+    </div>
+    </div>
+    
+    
+  </body>
+</html>
